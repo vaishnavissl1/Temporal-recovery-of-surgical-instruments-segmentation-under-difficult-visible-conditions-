@@ -10,7 +10,7 @@ from sitr.dataset import discover_sequences
 from sitr.stereo import SGBMParams, VerticalCorrection, calibration_path, disparity_pair, get_rectifier, lr_consistent, right_path
 from tools.check_stereo import read, read_mask, INSTRUMENT_IDS
 cv2.setNumThreads(8)
-root = r"C:\Users\Chandaluri Vaishnavi\Downloads\cvrsfesp\endovis2018_cvdataset"
+root = r"C:\Users\Chandaluri Vaishnavi\Downloads\endovis2018_cvdataset"
 t2 = json.load(open(r"C:\Users\Chandaluri Vaishnavi\Downloads\sitr_endovis2018\sitr_endovis2018\results\task2\stereo_check.json"))
 corrs = {k: VerticalCorrection(**v) for k, v in t2["vertical_corrections"].items()}
 seqs = {s.key: s for s in discover_sequences(root, require_labels=True, splits=("train",))}

@@ -243,11 +243,20 @@ def main() -> int:
             m = build_model(3, arch=a, pretrained=False)
             lo, ft = m(x)
             assert lo.shape == (2, 3, 64, 96), (a, lo.shape)
-            assert ft.shape[-2:] == (64, 96), (a, ft.shape)
+            if a in ("unet_classic", "deeplabv3p_r18", "segformer_b0"):
+                # Task P baselines are scored from their logits (full size, checked above); their feature maps are not used
+                # downstream and may be at a reduced resolution (DeepLabV3+ decodes at one quarter)
+                assert ft.ndim == 4 and ft.shape[0] == 2, (a, ft.shape)
+            else:
+                assert ft.shape[-2:] == (64, 96), (a, ft.shape)
             enc = encoder_param_names(a)
             n_enc = sum(p.numel() for n, p in m.named_parameters()
                         if n.split(".")[0] in enc)
-            assert n_enc > 0, f"{a}: encoder lr scaling would be a silent no-op"
+            if a == "unet_classic":
+                # trained from scratch (Task P baseline): no pretrained part, so no reduced encoder learning rate, by design
+                assert enc == (), f"{a}: a from-scratch model must declare no encoder group"
+            else:
+                assert n_enc > 0, f"{a}: encoder lr scaling would be a silent no-op"
             loss, parts = SegLoss(1, 1, 0.5)(lo, tgt)
             loss.backward()
             assert any(p.grad is not None and p.grad.abs().sum() > 0
@@ -686,7 +695,7 @@ def main() -> int:
             for fn in sorted(os.listdir(os.path.join(root, d))):
                 if not fn.endswith(".py") or fn == "make_dummy_dataset.py":
                     continue
-                src = open(os.path.join(root, d, fn)).read()
+                src = open(os.path.join(root, d, fn), encoding="utf-8", errors="replace").read()
                 if "make_dummy_dataset" in src:
                     offenders.append(f"{d}/{fn}")
         assert not offenders, f"synthetic generator referenced by {offenders}"

@@ -6,7 +6,7 @@ files unless it says "not measured". Measurement scripts are reproducible
 (`tools/bench_vram.py` is in the repo; the dataset scans were one-off scripts and
 their raw outputs are summarised here).
 
-Dataset root: `C:\Users\Chandaluri Vaishnavi\Downloads\cvrsfesp\endovis2018_cvdataset`
+Dataset root: `C:\Users\Chandaluri Vaishnavi\Downloads\endovis2018_cvdataset`
 Environment: conda env `sitr`, Python from `...\anaconda3\envs\sitr\python.exe`,
 torch 2.5.1+cu121, CUDA available. scipy 1.17.1, scikit-learn 1.9.1,
 opencv 5.0.0, numpy 2.4.6.
