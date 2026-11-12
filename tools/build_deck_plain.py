@@ -402,14 +402,15 @@ def main():
         ["mIoU (official)", "How well the drawn outline overlaps the true one, from 0 to 1.", "higher"],
         ["mcIoU, per-class IoU", "The same, with every class counted equally, so rare ones matter.", "higher"],
         ["Boundary F1, clDice", "Are the edges and the thin parts (shaft, thread, needle) right?", "higher"],
+        ["Accuracy, Dice, precision, recall", "Share of pixels right, and overlap scores that weigh hits and misses differently.", "higher"],
         ["AURC", "How costly the mistakes are if the system keeps only its most sure frames.", "lower"],
         ["AUROC", "How well its \"unsure\" score picks out the bad frames.", "higher"],
         ["Calibration error (ECE)", "When it says \"90% sure\", is it right about 90% of the time?", "lower"],
         ["Harmful-fix rate", "How often a fix makes a good frame worse.", "lower"],
         ["Size and speed", "Parameters, GFLOPs, milliseconds per frame.", "lower"],
     ]
-    table(s, X0 + 0.05, 2.05, 8.6, rows, [2.15, 5.55, 0.9], size=11.5, row_h=0.43)
-    label(s, X0 + 0.05, 6.0, 8.6, "All ranges are 95% intervals that resample whole videos, never single frames.", 12, GREY, False, italic=True)
+    table(s, X0 + 0.05, 2.0, 8.6, rows, [2.45, 5.25, 0.9], size=11, row_h=0.4)
+    label(s, X0 + 0.05, 6.3, 8.6, "All ranges are 95% intervals that resample whole videos, never single frames.", 12, GREY, False, italic=True)
     notes(s, "IoU is simply overlap: draw both outlines, divide the shared area by the combined area. Everything else is a different angle: per class, edges, how well the system knows when it is wrong, how honest its confidence is, how often a fix hurts, and how fast.")
     new[8] = s
 
@@ -427,9 +428,10 @@ def main():
         "Same data, same recipe, same scoring for all three.",
         "Ours is higher on all four test videos.",
         f"SegFormer-B0 is much smaller ({V['BlSegParams']} M) and faster ({V['BlSegMs']} ms): the price of accuracy is size.",
+        f"Other measures give the same order: pixel accuracy {V['PdOursAcc']}, {V['PdSegAcc']}, {V['PdUnetAcc']} and Dice {V['PdOursDice']}, {V['PdSegDice']}, {V['PdUnetDice']} (ours, SegFormer-B0, U-Net).",
         "DeepLabV3+ did not train stably (five attempts, one in full precision), so a fourth model is left out.",
         "Starting weights differ between models, so this compares design plus head start.",
-    ], size=12.5, space_after=5, line=1.0)
+    ], size=11.5, space_after=4, line=1.0)
     notes(s, "We trained the other two models ourselves with the same settings because nobody publishes a trained model for this dataset. Ours is best. Be upfront about two things: the smaller model is much faster, and DeepLabV3+ failed to train so it is not in the table.")
     new[9] = s
 
