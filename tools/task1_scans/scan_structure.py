@@ -1,3 +1,6 @@
+"""Scan the dataset folder layout: sequences, frame counts and image sizes.
+
+Usage: python scan_structure.py <dataset_root>"""
 import os, sys, json
 from pathlib import Path
 from PIL import Image

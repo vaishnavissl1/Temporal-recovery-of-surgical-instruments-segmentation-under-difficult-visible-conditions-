@@ -1,3 +1,6 @@
+"""Parse every EndoVis 2018 camera calibration file, group identical rigs by hash and report the camera parameters.
+
+Usage: python calib_all.py <dataset_root>"""
 import sys, re, hashlib
 from pathlib import Path
 import numpy as np, cv2

@@ -35,7 +35,7 @@ The datasets are not included in this repository; download them from their offic
 | mcIoU / mean Dice / pixel accuracy | 0.4956 / 0.7092 / 0.8346 |
 | Baselines, same training recipe | SegFormer-B0 0.4921, U-Net (from scratch) 0.4119 |
 | Per test sequence | 0.413 to 0.806 |
-| Bad-frame detection (AUROC) | 0.843 against low instrument IoU; 0.771 against the official score |
+| Bad-frame detection (AUROC) | 0.844 against low instrument IoU; 0.771 against the official score |
 | Frames flagged / corrected | 30.4% flagged, 25.6% corrected by the selector |
 | Cost of selective correction | 153 ms per frame, against 360 ms for correcting every frame (2.4x faster) |
 | All six model variants (M1 to M6) | mIoU between 0.6128 and 0.6141 |

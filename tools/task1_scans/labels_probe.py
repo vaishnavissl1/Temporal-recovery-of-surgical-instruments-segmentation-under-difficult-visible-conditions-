@@ -1,3 +1,6 @@
+"""Print the labels.json colour table of each training sequence and compare them.
+
+Usage: python labels_probe.py <dataset_root>"""
 import sys, json
 from pathlib import Path
 import numpy as np, cv2

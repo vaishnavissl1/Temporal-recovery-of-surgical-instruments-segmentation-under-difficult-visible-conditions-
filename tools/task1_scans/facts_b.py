@@ -1,3 +1,6 @@
+"""Collect dataset facts per sequence: frame counts, class presence and instrument statistics.
+
+Usage: python facts_b.py <dataset_root> <out_dir>"""
 import sys, json, random
 from pathlib import Path
 from collections import Counter, defaultdict

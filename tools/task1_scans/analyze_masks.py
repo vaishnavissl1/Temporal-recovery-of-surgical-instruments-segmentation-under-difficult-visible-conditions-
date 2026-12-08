@@ -1,3 +1,6 @@
+"""Summarise mask_scan.json: map label colours to the twelve EndoVis 2018 classes and report per-class pixel and frame counts.
+
+Usage: python analyze_masks.py <scan_dir>"""
 import json, sys
 from collections import defaultdict
 import numpy as np

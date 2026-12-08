@@ -1,3 +1,6 @@
+"""Write sample image/label overlays for chosen training and test sequences.
+
+Usage: python samples.py <dataset_root> <out_dir>"""
 import sys
 from pathlib import Path
 import numpy as np, cv2

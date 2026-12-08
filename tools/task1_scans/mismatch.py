@@ -1,3 +1,6 @@
+"""List sequences whose image and label files do not match one to one.
+
+Usage: python mismatch.py <dataset_root>"""
 import sys
 from pathlib import Path
 root = Path(sys.argv[1])
