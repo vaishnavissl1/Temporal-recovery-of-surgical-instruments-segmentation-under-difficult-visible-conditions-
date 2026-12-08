@@ -485,7 +485,7 @@ class DeepLabV3PlusR18(nn.Module):
     def train(self, mode: bool = True):
         """Keep the pretrained BatchNorm layers in evaluation mode (running statistics frozen, affine parameters still trained).
         With batch size 1 the batch statistics of a BatchNorm layer are noise, and the first run of this baseline diverged
-        (loss 0.56 at epoch 6, 1.90 at epoch 11). A deviation from the other models' recipe, forced by the batch size, stated in P1_PROTOCOL.md."""
+        (loss 0.56 at epoch 6, 1.90 at epoch 11). A deviation from the other models' recipe, forced by the batch size, stated with the baseline results."""
         super().train(mode)
         for m in self.modules():
             if isinstance(m, nn.BatchNorm2d):

@@ -20,5 +20,5 @@ mcIoU averages the 10 scored classes equally. Baseline columns appear when `resu
 **metric_ablation.tex.** The same single-model predictions scored under different definitions, one change from the official protocol per row (the first row is the reference). Points are
 mIoU points relative to the reference. Not for comparison with published numbers, whose protocols differ.
 
-**baseline_comparison.tex.** Models trained under an identical protocol (see results/paper/P1_PROTOCOL.md). Parameters in millions; GFLOPs counted as 2 x multiply-adds with the torch
+**baseline_comparison.tex.** Models trained under an identical protocol. Parameters in millions; GFLOPs counted as 2 x multiply-adds with the torch
 flop counter at 512x640; ms measured at batch 1 on the same GPU. Published numbers are NOT in this table; they belong in a separate block with a protocol column.

@@ -5,7 +5,7 @@ TASK 6 -- every number the write-up needs, on the OFFICIAL test sequences only.
     python -m tools.final_eval --actions work_v2/actions --choices results/task5/choices_test.npz \
         --root <endovis2018_cvdataset> --release work_v2/release --out results/task6
 
-Models (as defined in the brief; M4 and M6 carry identical information, the only
+Models (as defined for this study; M4 and M6 carry identical information, the only
 difference is whether the correction is CHOSEN or applied blindly):
     M1 segmentation only            mask A0
     M2 + stereo evidence            A1 on EVERY frame

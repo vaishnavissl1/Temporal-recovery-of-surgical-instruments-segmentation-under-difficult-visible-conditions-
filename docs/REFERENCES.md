@@ -1,6 +1,6 @@
 # References
 
-Every source behind `SOLUTION_V3.md` and `SOLUTION_V4.md`. 51 works, grouped by the
+Every source behind the method design. 51 works, grouped by the
 question they were read to answer. Retrieval status is marked honestly:
 
 - **[full]** full text retrieved and read (arXiv HTML/PDF, ar5iv, CVF, PMC, publisher HTML)
@@ -199,7 +199,7 @@ Again fusion, not auditing.
 
 **D4 [full]** Yang, G., Zhao, H., Shi, J., Deng, Z., Jia, J. *SegStereo: Exploiting
 Semantic Information for Disparity Estimation.* ECCV 2018.
-The closest prior art to the idea in `SOLUTION_V4.md`: it computes semantic features
+The closest prior art to the idea of this project: it computes semantic features
 for **both** views and warps right to left — but uses it as a training regulariser for
 disparity and never measures the disagreement.
 

@@ -7,7 +7,7 @@ TASK Q.2 / Q.3 (CPU part) -- how much could identity relabelling gain at most, a
 Code audit first (sitr/identity.py, the teammate's Stage 5). HungarianIdentityVerifier.__call__ returns IdentityResult(mask=mask, ...) with the INPUT mask: by its own stated design
 "identity uncertainty does NOT modify the segmentation mask" (lines 12-19 and 177-181). It also constructs `switches = 0` and never increments it, so the identity-switch metric it
 declares is never computed. Consequence, by construction: M7 (= M6 + Stage 5) has exactly the masks of M6, so its mIoU, mcIoU, per-class IoU and class sets are identical to M6's, whatever
-the data. The code is not changed here (contract in sitr/stage34_interface.py is respected; the two points are recorded in RUNLOG.md).
+the data. The code is not changed here (contract in sitr/stage34_interface.py is respected).
 
 What can be measured without changing it:
   1. A GROUND-TRUTH CEILING for any identity-relabelling stage (it uses ground truth, so it is an upper bound for the literature's mechanism, never a method): every connected region of

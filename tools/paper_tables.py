@@ -6,7 +6,7 @@ TASK P.5 -- LaTeX tables for the paper, generated from the result JSON files; no
 
 Writes results/paper/tables/*.tex (a bare `tabular` each, no table wrapper, IEEE two-column safe: \\hline rules, no packages beyond the standard ones) and results/paper/NUMBERS.md,
 which lists EVERY number placed in a table with the file and key path it was read from, so each can be checked in one step. A table whose input does not exist yet is skipped and listed.
-No generalisation table is produced: extra databases were not approved (RUNLOG.md, NEEDS OWNER).
+No generalisation table is produced: the study uses one dataset for every decision.
 """
 from __future__ import annotations
 

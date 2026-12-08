@@ -13,7 +13,7 @@ Rule (stated in the task): when a class is predicted in only ONE of the two view
   * a class predicted in the left view, absent from the right view and absent from every memory entry is DROPPED: its pixels become background (class 0). No probabilities are used.
 Gating. A4 is applied only on the frames the gate flags (reliability below tau = 0.64 and not degenerate), like every other action. It is NOT a learned-selector candidate here (that would need the
 selector's per-action features, which require the full action pipeline); it is a rule that fires or does not, so "gated like any other action" is implemented as "applied on flagged frames only".
-That is a stated simplification, recorded in RUNLOG.md.
+That is a stated simplification.
 
 Measured, out of fold (15 training sequences, each predicted by the fold model that excluded it; at the 256x320 cache grid, ground truth nearest-neighbour downsampled) and on the official test
 set (the saved 512x640 masks, official scoring at 1280x1024), the effect on (a) the hallucination rate (classes predicted with at least FLOOR but absent from the ground truth) and (b) the official

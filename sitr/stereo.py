@@ -4,7 +4,7 @@
 
 Everything here is classical OpenCV: no learning, no GPU, deterministic.
 
-Facts about the dataset this module is written around (DATASET_FACTS.md s.5):
+Facts about the dataset this module is written around:
   * calibration is per camera RIG, shared by several sequences (7 files, 19 seqs)
   * 8 files omit `Camera-0-Alpha` (skew) -> default 0
   * 3 files end with a corrupted dict line; 1 has CRLF and no final newline

@@ -58,7 +58,7 @@ action. M6 harmful corrections, % of corrected frames: 3.1 (published) / 2.4 / 2
 
 ## Was the null temporal result partly this bug? No.
 
-- The share of flagged frames whose A2 result is unchanged, the number the brief asked to watch, was 96.0% (identity)
+- The share of flagged frames whose A2 result is unchanged was 96.0% (identity)
   out of fold and 97.0% on test; it is 96.0% / 96.7% out of fold and 97.4% / 98.0% on test with Farneback / region.
   Task 3 reported 95.7%. Motion compensation did not reduce it.
 - A2 on flagged frames did not improve with either aligner out of fold; Farneback is lower with an interval that

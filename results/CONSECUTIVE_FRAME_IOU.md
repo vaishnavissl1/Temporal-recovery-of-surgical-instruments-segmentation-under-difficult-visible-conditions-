@@ -10,7 +10,7 @@ What the paper does and does not say about participants: in the rendering checke
 
 ## Definitions
 
-- **Instrument IoU**: per-class IoU over the 8 instrument classes, class counted if in either mask, empty pair = 1.0 (the definition the gate's target uses, and DATASET_FACTS.md section 6).
+- **Instrument IoU**: per-class IoU over the 8 instrument classes, class counted if in either mask, empty pair = 1.0 (the definition the gate's target uses).
 - **Region IoU**: IoU of the union of the instrument classes.
 - Resolution 1280x1024 (label PNGs); pairs are (t-1, t) of one sequence, used only when the two frame numbers differ by exactly 1 (no pair had to be skipped in any sequence).
 - Random pairs: for every frame, one partner drawn uniformly from the same sequence at least 20 frames away (seed 0), for scale.

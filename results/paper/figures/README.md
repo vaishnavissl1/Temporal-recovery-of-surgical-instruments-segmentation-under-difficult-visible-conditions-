@@ -88,5 +88,5 @@ Source files: `results/taskI/metric_ablation.json`
 
 ## Not produced
 
-- **Figure 13, qualitative frames.** Publishing EndoVis frames is governed by the dataset's own licence and data-use terms, which are not the owner's alone to approve (see NEEDS OWNER in RUNLOG.md); it is not generated on assumption.
-- Any figure of the list in task P.2 that does not appear above had its inputs missing at the time of the last run; `_manifest.json` lists the reason.
+- **Figure 13, qualitative frames.** Publishing EndoVis frames is governed by the dataset's own licence and data-use terms, so it is not included.
+- Any planned figure that does not appear above had its inputs missing at the time of the last run; `_manifest.json` lists the reason.

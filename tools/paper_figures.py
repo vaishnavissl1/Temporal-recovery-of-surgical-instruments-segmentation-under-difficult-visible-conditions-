@@ -7,7 +7,7 @@ TASK P.2 -- the paper figures. Every figure is drawn from a file under results/ 
 Each figure is written as PDF (vector, for LaTeX) and PNG at 300 dpi, with a colour-blind-safe palette (Okabe and Ito) and a distinct line style or marker per series so
 it also reads in greyscale, sized for a single IEEE column (3.5 in) unless a wider layout is stated, plus a caption file `figNN_*.txt`. `README.md` lists every figure,
 what it shows and its source files. A figure whose inputs do not exist yet is skipped and listed as MISSING in the README; nothing is fabricated to fill it.
-Figure 13 (qualitative frames) is deliberately not produced: publishing EndoVis frames is governed by the dataset licence (see RUNLOG.md, NEEDS OWNER).
+Figure 13 (qualitative frames) is deliberately not produced: publishing EndoVis frames is governed by the dataset licence.
 """
 from __future__ import annotations
 
@@ -383,8 +383,8 @@ def main():
         r = reg[n]
         lines += [f"## {n}", "", f"**{r['title']}.** {r['caption']}", "", "Source files: " + ", ".join(f"`{x}`" for x in r["sources"]), ""]
     lines += ["## Not produced", "",
-              "- **Figure 13, qualitative frames.** Publishing EndoVis frames is governed by the dataset's own licence and data-use terms, which are not the owner's alone to approve (see NEEDS OWNER in RUNLOG.md); it is not generated on assumption.",
-              "- Any figure of the list in task P.2 that does not appear above had its inputs missing at the time of the last run; `_manifest.json` lists the reason."]
+              "- **Figure 13, qualitative frames.** Publishing EndoVis frames is governed by the dataset's own licence and data-use terms, so it is not included.",
+              "- Any planned figure that does not appear above had its inputs missing at the time of the last run; `_manifest.json` lists the reason."]
     open(os.path.join(a.out, "README.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
     return 0
 

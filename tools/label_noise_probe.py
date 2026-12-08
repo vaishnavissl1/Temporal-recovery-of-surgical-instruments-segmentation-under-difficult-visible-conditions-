@@ -11,7 +11,7 @@ with no valid label, if any, are ignored).
 
 Writes results/taskL/oof_loss_ranking.csv (every training frame: sequence, frame, loss, official frame IoU at the working grid, instrument IoU) and, for the
 top frames, a three-panel image per frame (photograph | ground truth | model prediction) into work_v2/label_probe/ . The images contain EndoVis frames, so they
-stay on this machine: they are not committed and not published (dataset licence; see NEEDS OWNER in RUNLOG.md).
+stay on this machine: they are not committed and not published (dataset licence).
 """
 from __future__ import annotations
 

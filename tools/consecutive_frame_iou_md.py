@@ -36,7 +36,7 @@ L = ["# Consecutive-frame ground-truth IoU",
      "",
      "## Definitions",
      "",
-     f"- **Instrument IoU**: {R['definitions']['instrument_iou']} (the definition the gate's target uses, and DATASET_FACTS.md section 6).",
+     f"- **Instrument IoU**: {R['definitions']['instrument_iou']} (the definition the gate's target uses).",
      f"- **Region IoU**: {R['definitions']['region_iou']}.",
      f"- Resolution {R['definitions']['resolution']}; pairs are (t-1, t) of one sequence, used only when the two frame numbers differ by exactly 1 "
      "(no pair had to be skipped in any sequence).",

@@ -285,8 +285,9 @@ def main() -> int:
     }
     with open(os.path.join(release, "manifest.json"), "w") as f:
         json.dump(manifest, f, indent=2)
-    shutil.copy2(os.path.join(REPO, "HANDOFF.md"),
-                 os.path.join(release, "README_FOR_STAGE3.md"))
+    if os.path.exists(os.path.join(REPO, "HANDOFF.md")):
+        shutil.copy2(os.path.join(REPO, "HANDOFF.md"),
+                     os.path.join(release, "README_FOR_STAGE3.md"))
     size = sum(os.path.getsize(os.path.join(dp, f))
                for dp, _, fs in os.walk(release) for f in fs) / 1e6
     print(f"  release: {release} ({size:.0f} MB)")

@@ -159,7 +159,7 @@ def main():
     ap.add_argument("--out", default="results/task5")
     ap.add_argument("--retire-a1", action="store_true",
                     help="Task F.3: retire action A1 (stereo label transfer) and with it the stereo-temporal fusion that contains it. The candidate set becomes {A2, A3}; "
-                         "the always-A1 / fusion policies are not reported. The code and the earlier measurement of A1 stay in the record (results/task5, results/FINDINGS.md).")
+                         "the always-A1 / fusion policies are not reported. The code and the earlier measurement of A1 stay in the record (results/task5).")
     a = ap.parse_args()
     global CANDIDATES, RETIRE_A1
     RETIRE_A1 = bool(a.retire_a1)

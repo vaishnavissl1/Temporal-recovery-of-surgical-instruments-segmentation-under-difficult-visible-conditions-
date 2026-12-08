@@ -11,7 +11,7 @@ sequence 4 relative to the other three. With --cldice, centreline Dice per class
 
 Part 2 (rig leakage, analysis only, no retraining). Camera rigs are identified from the calibration files themselves (parsed values, not file
 names). For every training sequence: its rig and the number of frames in which each class appears. For every leave-one-rig-out split of the
-training sequences: which classes are left with no training frame at all (the rare-class constraint of DATASET_FACTS.md section 3). Which
+training sequences: which classes are left with no training frame at all (the rare-class constraint). Which
 training rig each test sequence shares a rig with. No fold is trained.
 """
 from __future__ import annotations

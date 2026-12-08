@@ -9,7 +9,7 @@ tools/paper_figures_p1.py from the result files; none contains a typed number) a
 results/paper/figures/_registry.json, the same text the paper uses. Only the figures that are plots are published:
 none of them shows an EndoVis frame, and the frame-image figure of the paper (a sample-frame panel) is not in this
 folder at all because of the frame-image licence. A SHA-256 of every published file is written beside it so that
-tools/submission_check.py can confirm the website serves exactly these files and nothing else in the image class.
+a check can confirm the website serves exactly these files and nothing else in the image class.
 """
 import hashlib
 import json

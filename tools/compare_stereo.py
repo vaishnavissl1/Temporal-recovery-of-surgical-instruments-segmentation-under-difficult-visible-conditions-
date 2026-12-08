@@ -13,7 +13,7 @@ fit on all training sequences.
 Indicator sets compared (same family, same K, same tau_train for every set, so
 only the indicators differ):
     paper4              the original four (confidence + temporal)
-    extended            the 9 (the baseline in the brief)
+    extended            the 9 (the baseline set)
     extended_stereo     9 + 3 stereo                       <- "9+3"
     nontemporal         confidence/shape only: NO temporal indicator at all
     nontemporal_stereo  nontemporal + 3 stereo   <- the fair "stereo replaces temporal?" test

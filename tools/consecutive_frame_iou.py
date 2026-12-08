@@ -9,7 +9,7 @@ offer at this frame rate. Computed at full 1280x1024 resolution from the label P
 
 Two definitions, both reported, neither substituted for the other:
   instrument_iou   sitr.metrics.instrument_iou: per-class IoU over the 8 instrument classes, a class counted if it is in either
-                   mask, an empty pair scoring 1.0. This is the definition the gate's target and DATASET_FACTS.md section 6 use.
+                   mask, an empty pair scoring 1.0. This is the definition the gate's target uses.
   region_iou       IoU of the binary union of the instrument classes (class identity ignored).
 
 A pair is (frame t-1, frame t) of one sequence, and is used only if the two frame file numbers differ by exactly 1 (pairs across a

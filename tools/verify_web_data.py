@@ -27,9 +27,9 @@ import sys
 
 # literal -> reason. Structural facts about the setup or a fixed, stated choice, not a measured result.
 ALLOWED_LITERALS = {
-    "1280x1024": "image resolution of the dataset (DATASET_FACTS.md)",
-    "512x640": "training resolution chosen for the 4 GB GPU (RUNLOG.md)",
-    "3.3 GB": "usable GPU memory budget stated in the brief",
+    "1280x1024": "image resolution of the dataset",
+    "512x640": "training resolution chosen for the 4 GB GPU",
+    "3.3 GB": "usable GPU memory budget of the laptop",
     "4 GB": "GPU memory of the laptop used",
     "0.5": "AUROC chance level, and the bad-frame rule (instrument IoU below 0.5) defined in tools/final_eval.py",
     "1.0": "axis end of a fixed 0.5 to 1.0 AUROC scale",
@@ -38,9 +38,9 @@ ALLOWED_LITERALS = {
     "2020": "publication year of the EndoVis 2018 challenge paper (a citation, not a result)",
     "10527017": "Zenodo record identifier of the licensed copy of EndoVis 2017 (a citation, not a result)",
     "3050": "name of the GPU (RTX 3050 Ti)",
-    "95%": "confidence level of the bootstrap intervals (stated choice in the brief)",
+    "95%": "confidence level of the bootstrap intervals (stated choice of the study)",
     "2001.11190": "arXiv identifier of the EndoVis 2018 challenge paper (a citation, not a result)",
-    "1 px": "stated threshold above which the label-free vertical correction is applied (tools/check_stereo.py, RUNLOG.md)",
+    "1 px": "stated threshold above which the label-free vertical correction is applied (tools/check_stereo.py)",
 }
 
 
