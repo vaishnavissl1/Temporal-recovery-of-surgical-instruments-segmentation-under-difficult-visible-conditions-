@@ -1,4 +1,4 @@
-# Selective Temporal Recovery of Robotic Surgical Instrument Segmentation
+# Identifying and Correcting Difficult Frames in Robotic Surgery Video Segmentation
 
 Segmentation of robotic surgery video (EndoVis 2018, 12 classes) with a per-frame reliability check that flags frames
 whose segmentation is likely to be wrong, and a selector that decides, frame by frame, whether to apply a correction.
